@@ -1,0 +1,6 @@
+INFO:     Started server process [9340]
+INFO:     Waiting for application startup.
+2026-03-09 12:53:10,547 [INFO] main - RPC connected: https://api.mainnet-beta.solana.com...
+2026-03-09 12:53:10,549 [WARNING] main - TRADER_PRIVATE_KEY is not set. Wallet extension can connect, but bot start is disabled.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
